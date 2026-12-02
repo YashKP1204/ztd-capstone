@@ -9,7 +9,8 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/Infrathrone-Devops-Park/ztd-capstone
+    # repoURL: https://github.com/Infrathrone-Devops-Park/ztd-capstone
+    repoURL: https://github.com/YashKP1204/ztd-capstone
     targetRevision: main
     path: deploy/helm/ztd-capstone
     helm:
